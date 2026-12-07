@@ -55,8 +55,8 @@
 <img width="1310" height="897" alt="Screenshot 2026-12-03 104026" src="https://github.com/user-attachments/assets/65a4c784-a326-4331-829d-78c6f9f1a62f" />
 
 
-### Name: ADHITHI S
-### Register Number: 26015384
+### Name: SS TARUN
+### Register Number: 26009016
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
